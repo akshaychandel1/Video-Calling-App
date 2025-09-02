@@ -23,7 +23,7 @@ const RoomPage = () => {
       container: element,
       sharedLinks:[{
          name:'Copy Meetings Link',
-         url:`http://localhost:5173/room/${roomId}`,
+         url:`https://video-calling-akshay.vercel.app/room/${roomId}`,
       }],
       scenario: {
           mode: ZegoUIKitPrebuilt.OneONoneCall, // To implement 1-on-1 calls, modify the parameter here to [ZegoUIKitPrebuilt.OneONoneCall].
